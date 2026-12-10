@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { Expand, Play, ShieldCheck } from 'lucide-react';
 import {
   BRAND_ASSETS,
+  DEMO_VIDEOS,
   GALLERY_ITEMS,
   GalleryItem,
-  JOURNEY_VIDEO,
   VideoItem,
 } from '../data/academyData';
 
@@ -54,7 +54,7 @@ export function AboutAndGallery({
               About Chanu SK · Chanu SK Info Tech
             </p>
             <h2 className="mt-2.5 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#0B192C] leading-tight">
-              From Indian Army Discipline to 14+ Years of Enterprise SAP Leadership
+              14+ Years of Enterprise SAP Project Delivery &amp; Corporate Mentorship
             </h2>
             <p className="mt-5 text-base text-slate-600 leading-relaxed">
               Chanu SK is an <strong className="font-semibold text-[#0B192C]">SAP Certified Project Manager</strong>{' '}
@@ -62,10 +62,9 @@ export function AboutAndGallery({
               mentoring experience across SAP S/4HANA FICO, MM, SD, PS, and End-User ERP processes.
             </p>
             <p className="mt-4 text-base text-slate-600 leading-relaxed">
-              Drawing from his journey transitioning from the Indian Army into enterprise SAP
-              consulting, Chanu built <strong className="font-semibold text-[#0B192C]">Chanu SK Info Tech</strong>{' '}
-              to bridge the gap between academic theory and what global clients actually expect on
-              live SAP projects.
+              Through <strong className="font-semibold text-[#0B192C]">Chanu SK Info Tech</strong>,
+              Chanu bridges the gap between academic theory and what global enterprise clients
+              actually expect on live SAP implementation and support projects.
             </p>
 
             {/* Editorial Numbered Pillars */}
@@ -88,7 +87,7 @@ export function AboutAndGallery({
             </div>
           </div>
 
-          {/* Right Media Column: Studio Desk Feature + Army-to-SAP Journey Video */}
+          {/* Right Media Column: Studio Desk Feature + Featured SAP Demo Banner */}
           <div className="lg:col-span-6 space-y-6">
             <button
               type="button"
@@ -126,27 +125,27 @@ export function AboutAndGallery({
               </div>
             </button>
 
-            {/* Featured Journey Story Video Banner */}
+            {/* Featured Demo Class Video Banner */}
             <div className="rounded-2xl bg-[#0B192C] text-white p-6 border border-[#0B192C] flex flex-col sm:flex-row sm:items-center justify-between gap-5">
               <div className="space-y-1.5">
                 <div className="flex items-center gap-2 text-xs font-semibold text-[#F59E0B]">
                   <ShieldCheck className="w-4 h-4 shrink-0" />
-                  <span>Featured Mentor Story · YouTube</span>
+                  <span>Featured Real-Time Demo · YouTube</span>
                 </div>
                 <h3 className="text-lg font-bold text-white leading-snug">
-                  {JOURNEY_VIDEO.title}
+                  {DEMO_VIDEOS[0].title}
                 </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  {JOURNEY_VIDEO.subtitle}
+                  {DEMO_VIDEOS[0].subtitle}
                 </p>
               </div>
               <button
                 type="button"
-                onClick={() => onWatchVideo(JOURNEY_VIDEO)}
+                onClick={() => onWatchVideo(DEMO_VIDEOS[0])}
                 className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-[#0B192C] bg-[#F59E0B] hover:bg-[#D97706] hover:text-white rounded-xl transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Play className="w-4 h-4 fill-current" />
-                <span>Watch Story</span>
+                <span>Watch Demo</span>
               </button>
             </div>
           </div>

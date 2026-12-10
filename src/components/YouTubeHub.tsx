@@ -3,7 +3,6 @@ import { Check, ExternalLink, ListVideo, Play, Youtube } from 'lucide-react';
 import {
   DEMO_VIDEOS,
   INTERVIEW_WORKSHOP_PLAYLIST,
-  JOURNEY_VIDEO,
   MOCK_INTERVIEW_VIDEOS,
   VideoItem,
   YOUTUBE_CHANNELS,
@@ -243,7 +242,7 @@ export function YouTubeHub({ onWatchVideo }: YouTubeHubProps) {
                     : 'text-slate-300 hover:text-white'
                 }`}
               >
-                Workshop &amp; Story
+                Interview Workshop
               </button>
             </div>
           </div>
@@ -276,13 +275,13 @@ export function YouTubeHub({ onWatchVideo }: YouTubeHubProps) {
             </div>
           )}
 
-          {/* Tab Panel: Interview Workshop Playlist + Army-to-SAP Journey */}
+          {/* Tab Panel: Interview Workshop Playlist + Featured Mock Interview */}
           {activeTab === 'workshop' && (
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
               <div className="lg:col-span-5">
                 <VideoThumbnailCard
-                  video={JOURNEY_VIDEO}
-                  indexLabel="STORY"
+                  video={MOCK_INTERVIEW_VIDEOS[0]}
+                  indexLabel="WORKSHOP PREVIEW"
                   onWatch={onWatchVideo}
                 />
               </div>

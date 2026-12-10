@@ -25,7 +25,7 @@ export interface VideoItem {
   id: string;
   youtubeId: string;
   title: string;
-  category: 'demo' | 'mock' | 'story';
+  category: 'demo' | 'mock';
   subtitle: string;
   url: string;
   durationLabel?: string;
@@ -106,15 +106,6 @@ export const DEMO_VIDEOS: VideoItem[] = [
     url: 'https://youtu.be/PrXKE8ZjqK8?si=OAnetV67XioYd3wA',
   },
 ];
-
-export const JOURNEY_VIDEO: VideoItem = {
-  id: 'army-to-sap',
-  youtubeId: 'vbv6J5y_kys',
-  title: 'My Journey from Indian Army to SAP Real-Time Trainer',
-  category: 'story',
-  subtitle: 'Discipline, career transition, enterprise SAP leadership & mentoring 59.5K+ learners',
-  url: 'https://youtu.be/vbv6J5y_kys?si=1W7gB713FeNFQE1u',
-};
 
 export const MOCK_INTERVIEW_VIDEOS: VideoItem[] = [
   {

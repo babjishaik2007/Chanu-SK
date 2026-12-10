@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ArrowRight, Award, MessageCircle, PlayCircle, User } from 'lucide-react';
 import {
   BRAND_ASSETS,
-  JOURNEY_VIDEO,
+  DEMO_VIDEOS,
   VideoItem,
   buildWhatsAppUrl,
 } from '../data/academyData';
@@ -63,8 +63,7 @@ export function Hero({ onWatchVideo }: HeroProps) {
 
             <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
               Practical, project-driven SAP training in Telugu &amp; English—backed by 14+ years of
-              enterprise SAP project delivery, Indian Army discipline, and 59.5K+ YouTube
-              subscribers.
+              enterprise SAP project delivery and 59.5K+ YouTube subscribers.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -88,15 +87,15 @@ export function Hero({ onWatchVideo }: HeroProps) {
               </a>
             </div>
 
-            {/* Direct Featured Story Trigger */}
+            {/* Direct Featured Demo Trigger */}
             <div className="mt-8 pt-6 border-t border-slate-200/80 flex flex-wrap items-center gap-x-6 gap-y-3">
               <button
                 type="button"
-                onClick={() => onWatchVideo(JOURNEY_VIDEO)}
+                onClick={() => onWatchVideo(DEMO_VIDEOS[0])}
                 className="group inline-flex items-center gap-2.5 text-sm font-semibold text-[#0B192C] hover:text-[#0070F3] transition-colors cursor-pointer"
               >
                 <PlayCircle className="w-5 h-5 text-[#0070F3] group-hover:scale-105 transition-transform shrink-0" />
-                <span>Watch: My Journey from Army to SAP Real-Time Trainer</span>
+                <span>Watch Free Demo: SAP S/4HANA Finance / FICO</span>
               </button>
               <span className="text-xs text-slate-500">
                 Direct WhatsApp · +91 9014791883
